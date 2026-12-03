@@ -2,7 +2,7 @@
 
 <h2>Summary</h2>
 
-This project will show how to setup a Osticket with azure and to be able to use it as the administrator.<br/>
+This project will show how to setup a Osticket with azure.<br/>
 
 <h2>Utilities Used</h2>
 
