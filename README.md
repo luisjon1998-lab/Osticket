@@ -2,7 +2,7 @@
 
 <h2>Summary</h2>
 
-This project will show how to setup a Osticket with azure.<br/>
+This project will show how to setup a Osticket with azure in a simple step by step process.<br/>
 
 <h2>Utilities Used</h2>
 
